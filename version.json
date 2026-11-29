@@ -1,7 +1,9 @@
 {
-  "version": "2.9.1",
-  "exe_url": "https://github.com/YalinFrncgllr/Gemlock-releases/releases/download/2.9.1/Gemlock.exe",
-  "exe_sha256": "145bf02ece61ecad55ea4b664d394b8939c43a2fd8276a5e1cf7583fef600ba2",
-  "notes": "Yeni kurulum programı (Gemlock-Setup.exe). Yeni ayar: 'Maç başlayınca Gemlock'u kapat' (varsayılan açık, en güvenlisi); kapatırsan Gemlock maç sırasında uyur ve üst üste oyunlarda, remake'lerde kendiliğinden çalışır. Şeritteki ✕ artık sadece şeridi gizliyor.",
-  "notes_en": "New installer (Gemlock-Setup.exe). New setting 'Close Gemlock when a match starts' (on by default, the safest); turn it off and Gemlock sleeps during matches and works by itself across back-to-back games and remakes. The strip's ✕ now only hides the strip."
+  "version": "2.9.2",
+  "setup_url": "https://github.com/YalinFrncgllr/Gemlock-releases/releases/download/2.9.2/Gemlock-Setup.exe",
+  "setup_sha256": "d01a20ba1b59d30de9334d1bb8e7c9c92e9c59c353a6c235d144b05d61eabfa5",
+  "exe_url": "https://github.com/YalinFrncgllr/Gemlock-releases/releases/download/2.9.2/Gemlock.exe",
+  "exe_sha256": "4c9cc9062f516b01df9ece1bbcd0ffe78af5871b254c497e97b40f91411c8415",
+  "notes": "Gemlock artık normal bir program klasörü olarak kuruluyor: maç başlarken çıkan 'geçici klasör silinemedi' uyarısı bitti. Güncellemeler artık kurulum programıyla sessizce yapılıyor. (Eski sürümden geçerken güncelleme bir kez daha sorulabilir, Evet de.)",
+  "notes_en": "Gemlock now installs as a regular program folder: no more 'Failed to remove temporary directory' warning when a match starts. Updates now run silently through the installer. (When moving from an older version, Gemlock may ask to update once more; accept it.)"
 }
